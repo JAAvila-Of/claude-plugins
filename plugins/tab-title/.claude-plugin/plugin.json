@@ -1,0 +1,6 @@
+{
+  "name": "tab-title",
+  "version": "0.1.0",
+  "description": "/title <texto> pone el texto como título de la sesión y del tab de la terminal",
+  "author": { "name": "JAAvila-Of" }
+}

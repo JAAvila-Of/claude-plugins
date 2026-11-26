@@ -1,0 +1,11 @@
+{
+  "name": "jaavila-plugins",
+  "owner": { "name": "JAAvila-Of" },
+  "plugins": [
+    {
+      "name": "tab-title",
+      "source": "./plugins/tab-title",
+      "description": "/title <text> sets the session name and the terminal tab title"
+    }
+  ]
+}
